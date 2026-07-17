@@ -1,0 +1,33 @@
+ +--------------------------------------------+----------------------+----------+           Summary 
+ | function                                   | acc. runtime         | calls    |           Summary 
+ +--------------------------------------------+----------------------+----------+           Summary 
+ | solve step                                 |   933.4978s          | 1        |           Summary 
+ |  step actions                              |      0.0000s         | 2        |           Summary 
+ |  preparation particles                     |      1.0317s         | 22       |           Summary 
+ |  update connectivity                       |    188.5263s         | 22       |           Summary 
+ |  assembly active domain                    |      0.4826s         | 17       |           Summary 
+ |  instancing dof manager                    |     22.5548s         | 17       |           Summary 
+ |  creation newton cache                     |     78.9950s         | 17       |           Summary 
+ |   instancing csr generator                 |      71.9594s        | 17       |           Summary 
+ |  postprocessing & output                   |      0.1870s         | 22       |           Summary 
+ |  writing restart                           |      2.6075s         | 5        |           Summary 
+ |  newton iteration                          |    634.5479s         | 21       |           Summary 
+ |   step actions                             |       0.0000s        | 21       |           Summary 
+ |   compute system                           |     412.7473s        | 106      |           Summary 
+ |    preparation material points             |        0.0004s       | 106      |           Summary 
+ |    interpolation to mps                    |        0.0002s       | 212      |           Summary 
+ |    computation material points             |        0.0005s       | 106      |           Summary 
+ |    computation active cells                |        0.0030s       | 106      |           Summary 
+ |    computation elements                    |        0.0008s       | 106      |           Summary 
+ |    computation cell elements               |        0.0001s       | 106      |           Summary 
+ |    computation particles                   |      379.5359s       | 106      |           Summary 
+ |    computation constraints                 |       11.1187s       | 106      |           Summary 
+ |    compute body loads                      |        0.0001s       | 106      |           Summary 
+ |    compute distributed loads               |        0.0002s       | 212      |           Summary 
+ |   evaluation residuals                     |       0.0110s        | 106      |           Summary 
+ |    computation spatial fluxes              |        0.0032s       | 106      |           Summary 
+ |   convergence check                        |       0.0006s        | 106      |           Summary 
+ |   conversion VIJ to CSR                    |      50.0298s        | 85       |           Summary 
+ |   dirichlet on CSR                         |       0.0001s        | 85       |           Summary 
+ |   linear solve                             |     171.6925s        | 85       |           Summary 
+ +--------------------------------------------+----------------------+----------+           Summary
