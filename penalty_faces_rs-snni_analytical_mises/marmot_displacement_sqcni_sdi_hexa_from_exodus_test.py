@@ -49,7 +49,7 @@ from edelweissmpm.particlemanagers.kdbinorganizedparticlemanager import (
     KDBinOrganizedParticleManager,
 )
 from edelweissmpm.particles.marmot.marmotparticlewrapper import MarmotParticleWrapper
-# from edelweissmpm.solvers.nqs import NonlinearQuasistaticSolver
+from edelweissmpm.solvers.nqs import NonlinearQuasistaticSolver
 from edelweissmpm.solvers.nqsmarmotparallel import NQSParallelForMarmot
 
 
@@ -293,6 +293,7 @@ def run_sim(restart_file=None):
             # particleDistributedLoads=[pressureTop],
             # predictor=LinearPredictor(),
             restartWriteInterval=5,
+            skipZeroIncrements=True
         )
 
     except StepFailed as e:
